@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Manual de FantasmaCapture</title>
+<style>
+:root{color-scheme:light dark}
+body{font:17px/1.55 -apple-system,system-ui,sans-serif;max-width:680px;margin:0 auto;padding:48px 20px 80px}
+h1{font-size:34px;line-height:1.15;margin:0 0 4px}h2{font-size:22px;margin:44px 0 8px}h3{font-size:17px;margin:24px 0 4px}
+p,ul,ol{margin:8px 0}li{margin:5px 0}table{border-collapse:collapse;width:100%;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid #8885}
+.nota{border:1px solid #8886;border-radius:10px;padding:12px 16px;margin:16px 0}
+@media print{body{font-size:11pt;padding:0}h2,h3{break-after:avoid}tr,.nota{break-inside:avoid}}
+</style></head><body>
+<h1>Manual de FantasmaCapture</h1>
+<p>Versión 0.2.6. Para Mac con Apple Silicon y macOS 15 o superior.</p>
+
+<h2>Instalar</h2>
+<ol>
+<li>Abre el archivo <b>.dmg</b> y arrastra FantasmaCapture a <b>Aplicaciones</b>.</li>
+<li>Ábrela desde Aplicaciones. macOS la frenará porque no está registrada con Apple. Cierra el aviso sin mandarla a la basura.</li>
+<li>Ve a <b>Ajustes del Sistema → Privacidad y seguridad</b>, baja hasta Seguridad y toca <b>Abrir de todos modos</b>.</li>
+<li>Permite la pantalla, la cámara y el micrófono, según lo que vayas a usar. Después de permitir la pantalla, cierra la app y vuelve a abrirla.</li>
+</ol>
+<p class="nota">Abre solo la copia de la página oficial. Si la recibiste por otro lado, bórrala y descárgala de nuevo.</p>
+
+<h2>Tu primera grabación</h2>
+<ol>
+<li>Abajo a la izquierda, enciende <b>Pantalla</b>, <b>Cámara</b> o las dos.</li>
+<li>Habla y mira la barra de tu voz. Debe llegar a la zona verde.</li>
+<li>Toca el botón rojo o presiona <b>⌘R</b>. Hazlo otra vez para detener.</li>
+<li>Toca <b>Mostrar</b> para ver el archivo. Todos quedan en <b>Películas → FantasmaCapture</b>.</li>
+</ol>
+<p>Haz una prueba corta antes de grabar algo importante. La app necesita al menos 3 GB libres para empezar.</p>
+
+<h2>Pantalla y cámara</h2>
+<p>La flecha junto a cada botón abre sus opciones.</p>
+<h3>Pantalla</h3>
+<ul>
+<li><b>Pantalla completa:</b> una o varias pantallas.</li>
+<li><b>Solo una parte:</b> ajusta el recuadro y toca <b>Usar esta parte</b>. Puede ser libre, horizontal, vertical o cuadrada.</li>
+<li><b>Solo una ventana:</b> elige la ventana en la lista.</li>
+<li><b>Mostrar FantasmaCapture:</b> actívalo si quieres que la app y sus plugins salgan en el video.</li>
+</ul>
+<h3>Cámara</h3>
+<ul>
+<li>Arrástrala en la vista previa para cambiarla de lugar.</li>
+<li>Elige cuadro o círculo, y tamaño pequeño, mediano o grande.</li>
+<li>También puedes usar espejo, desenfocar el fondo, seguir tu cara o ponerle borde.</li>
+</ul>
+
+<h2>Escenas</h2>
+<p>Cada escena recuerda qué pantallas y cámaras se ven y dónde van. Toca <b>+</b> para crear una igual a la actual. Haz clic derecho en su nombre para cambiarlo o quitarla. Con <b>⌘1</b> a <b>⌘9</b> pasas de una a otra.</p>
+
+<h2>Audio</h2>
+<ol>
+<li>Pon el micrófono a unos 5 a 10 cm de tu boca, un poco de lado.</li>
+<li>Con <b>Entrada</b> en 0, sube la perilla de tu interfaz hasta que diga <b>Bajo</b> o <b>Bien</b>. Si dice <b>Rompe</b>, bájala.</li>
+<li>Toca <b>Ajustar mi voz</b> y habla 13 segundos con la fuerza con la que vas a grabar.</li>
+</ol>
+<ul>
+<li><b>Añadir entrada:</b> suma otro micrófono, una interfaz o el sonido del Mac.</li>
+<li><b>Quitar ruido de fondo:</b> es solo para voz. Apágalo si grabas un instrumento.</li>
+<li><b>Añadir plugin:</b> usa los efectos Audio Unit que ya tengas instalados. Toca su nombre para abrirlo.</li>
+<li><b>Oírme con efectos:</b> úsalo con audífonos para que no haya un chillido.</li>
+<li><b>Guardar también la voz limpia:</b> añade una pista sin plugins ni reducción de ruido, por si quieres cambiar los efectos después.</li>
+</ul>
+
+<h2>Formato del video</h2>
+<p>Toca el texto de arriba a la derecha para cambiarlo antes de grabar.</p>
+<table>
+<tr><th>Formato</th><th>Úsalo para</th></tr>
+<tr><td>Normal (HEVC)</td><td>Casi todo. Pesa poco y se ve muy bien.</td></tr>
+<tr><td>Compatible (H.264)</td><td>Subir el video sin editarlo.</td></tr>
+<tr><td>Máxima (ProRes)</td><td>Editar. Pesa mucho.</td></tr>
+</table>
+<ul>
+<li>Elige 1080p o 4K, y 30 o 60 fps.</li>
+<li><b>Guardar cada fuente aparte</b> crea además un video por cada pantalla y cámara.</li>
+<li>Si tu boca se mueve después de tu voz, usa <b>Adelantar la cámara</b>.</li>
+</ul>
+<p>En Normal y Máxima el video puede traer varias pistas de audio. La primera es la mezcla; las demás vienen apagadas para que no suenen dobles. En tu editor las puedes encender.</p>
+
+<h2>Transmitir en vivo</h2>
+<ol>
+<li>Toca <b>Transmitir</b> y elige YouTube, Twitch, Kick u Otra.</li>
+<li>Pega tu clave de transmisión. En Kick y Otra también necesitas la dirección del servidor.</li>
+<li>Toca <b>Salir en vivo</b>. Para acabar, abre el mismo botón y toca <b>Terminar transmisión</b>.</li>
+</ol>
+<ul>
+<li>En Twitch, <b>Solo probar</b> revisa la conexión sin salir al aire.</li>
+<li><b>Grabar también en el Mac</b> guarda una copia con la calidad completa.</li>
+<li><b>Dejar internet para otros</b> usa la mitad de la conexión, a 30 fps.</li>
+<li>Si tu internet baja, la app reduce la calidad y la vuelve a subir sola.</li>
+</ul>
+<p class="nota">No muestres tu clave en pantalla ni la compartas. Si alguien la vio, cámbiala en tu plataforma.</p>
+
+<h2>Atajos</h2>
+<table>
+<tr><td>⌘R</td><td>Grabar o detener</td></tr>
+<tr><td>⌘O</td><td>Abrir la carpeta de videos</td></tr>
+<tr><td>⌘1 a ⌘9</td><td>Cambiar de escena</td></tr>
+<tr><td>⌘Q</td><td>Salir. Si estás grabando, primero guarda el video</td></tr>
+</table>
+
+<h2>Si algo falla</h2>
+<h3>No aparece la pantalla, la cámara o el micrófono</h3>
+<p>Revisa los permisos en Ajustes del Sistema → Privacidad y seguridad, y vuelve a abrir la app. Si es la cámara, cierra otras apps que la usen y toca <b>Buscar cámaras otra vez</b>.</p>
+<h3>Un plugin no abre o corta el sonido</h3>
+<p>Comprueba que su licencia esté activa. Si cerró la app, la próxima vez no se abrirá solo: quítalo y vuelve a ponerlo.</p>
+<h3>Se pierden cuadros</h3>
+<p>Prueba con 30 fps o 1080p.</p>
+<h3>La transmisión no conecta</h3>
+<p>Copia otra vez la clave. La dirección debe empezar con <b>rtmps://</b> o <b>rtmp://</b>. YouTube puede tardar 24 horas en activar tu primera transmisión.</p>
+
+<h2>Desinstalar</h2>
+<p>Cierra la app y mueve FantasmaCapture a la basura. En <a href="privacidad.html">Privacidad</a> están los pasos para borrar también tus ajustes y claves.</p>
+
+<h2>Legal</h2>
+<p>FantasmaCapture es gratis por ahora y se entrega sin garantía. No recolecta tus datos. Las condiciones completas están en <a href="licencia.html">Licencia de uso</a> y <a href="privacidad.html">Privacidad</a>.</p>
+<p>© 2026 Señor Díaz. Todos los derechos reservados.</p>
+</body></html>
